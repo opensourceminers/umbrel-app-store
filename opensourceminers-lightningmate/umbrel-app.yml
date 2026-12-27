@@ -2,7 +2,7 @@ manifestVersion: 1
 id: opensourceminers-lightningmate
 category: bitcoin
 name: Lightning Mate
-version: "0.10.1"
+version: "0.11.0"
 tagline: Profit-aware management & autopilot for your Lightning node
 description: >-
   Lightning Mate manages your Lightning node so you don't have to babysit it.
@@ -45,13 +45,13 @@ description: >-
   node or move your funds.
 
 releaseNotes: |-
-  Connecting Amboss is now one guided card in Settings, and every place that needs your key leads there.
+  Your offers are priced from what buyers really pay, and channels you sold charge what they are worth.
 
-  - Settings sits in the top bar with its name; on a phone it is a large gear
-  - Settings opens with Amboss: three steps — log in with your node (the message is signed right there), make a key, paste it; Amboss checks it before it is kept
-  - A key Amboss rejects is replaced right there, without removing it first
-  - "Sign a message" is its own section and says up front when write mode is missing
-  - "Connect Amboss" on Market, the start page, the Autopilot and the first start opens the card directly
+  - Offers start just under the market's price and learn from which purchases came and which went elsewhere, with a firm lower limit
+  - Market → Sell says what your offer asks, its last price step and why
+  - A channel you sold charges at least your Protect fee during the lease and a week after, never more than its order promised
+  - Offers are looked after before channels are opened, so coins that sell better than they route stay free for selling
+  - The close list and the idle-channel alert say what the freed coins would bring as a sale
 
   Full release notes are available at https://github.com/opensourceminers/lightningmate/releases
 developer: opensourceminers.de

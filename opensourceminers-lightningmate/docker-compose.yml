@@ -7,7 +7,7 @@ services:
       APP_PORT: 3001
 
   web:
-    image: ghcr.io/opensourceminers/lightningmate:v0.10.1@sha256:17f2e3ab3d537381f9ad70e5c7baa93f1c1d772712e0aaae999a76d10866b202
+    image: ghcr.io/opensourceminers/lightningmate:v0.11.0@sha256:3f68895f64a10e6632a95b45e8a70c6b048ed24f11f1d2c86f2f2029ba5e5826
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 1m
