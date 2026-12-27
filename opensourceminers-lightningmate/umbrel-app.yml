@@ -2,7 +2,7 @@ manifestVersion: 1
 id: opensourceminers-lightningmate
 category: bitcoin
 name: Lightning Mate
-version: "0.11.0"
+version: "0.12.0"
 tagline: Profit-aware management & autopilot for your Lightning node
 description: >-
   Lightning Mate manages your Lightning node so you don't have to babysit it.
@@ -45,24 +45,26 @@ description: >-
   node or move your funds.
 
 releaseNotes: |-
-  Your offers are priced from what buyers really pay, and channels you sold charge what they are worth.
+  A new look for every tab, with a start page that is a real dashboard.
 
-  - Offers start just under the market's price and learn from which purchases came and which went elsewhere, with a firm lower limit
-  - Market → Sell says what your offer asks, its last price step and why
-  - A channel you sold charges at least your Protect fee during the lease and a week after, never more than its order promised
-  - Offers are looked after before channels are opened, so coins that sell better than they route stay free for selling
-  - The close list and the idle-channel alert say what the freed coins would bring as a sale
+  - The start page shows your earnings as a curve, routing and sold channels apart, beside what needs you and what the autopilot did
+  - Market → Sell shows your price beside what other sellers' channels really sold for in the last 30 days
+  - Quieter tables and clearer colours: orange is your side of a channel, blue is theirs
+  - Laid out for desktop, tablet and phone
+  - Fees, refills and selling work as in 0.11.0, and your settings stay as they are
+  - New to you if you skipped 0.11.0: offers are priced from what buyers really pay, and a channel you sold charges at least your Protect fee
 
   Full release notes are available at https://github.com/opensourceminers/lightningmate/releases
 developer: opensourceminers.de
 website: https://opensourceminers.de
 icon: https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/icon.svg
 gallery:
-  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/1.png
-  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/2.png
-  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/3.png
-  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/4.png
-  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/5.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/1-start.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/2-channels.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/3-node.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/4-sell.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/5-analytics.png
+  - https://cdn.jsdelivr.net/gh/opensourceminers/umbrel-app-store@master/opensourceminers-lightningmate/gallery/0.12.0/6-autopilot.png
 dependencies:
   - lightning
 repo: https://github.com/opensourceminers/lightningmate
